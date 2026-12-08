@@ -1,0 +1,18 @@
+{
+  "name": "hono-bbs",
+  "compatibility_date": "2025-03-04",
+  "pages_build_output_dir": "./dist",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    "JWT_SECRET": "h7Kp2Qz9Lm4Xv8Rt6Nc3Wd5Ys1Bf0GjA"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "magicreator",
+      "database_id": "fed57d94-d1d5-4c89-8f9d-8508c687abe0"
+    }
+  ]
+}
